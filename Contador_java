@@ -1,0 +1,29 @@
+public class Contador {
+    int inicio;
+    int final;
+//Constructor
+    public Contador(int inicio, int final){
+        this.inicio = inicio;
+        this.final = final;   
+    }
+   public void contar(){
+        //Método para contar desde inicio hasta final
+        //Solución 1 
+        for (int i=inicio;i<=final;i++){
+            System.out.println(i);
+        }
+   }
+    //Solución 2
+    while (inicio<final){
+        sysout.println(inicio);
+        inicio++;
+    }    
+}
+//suma desde inicio hasta final
+public int sumar(){
+    int suma=0;
+    //Tenemos que sumar y almacenar en suma, la suma desde inicio hasta final
+    for (int i=inicio;i<=final;i++){
+        suma=suma+i;
+    }
+}
